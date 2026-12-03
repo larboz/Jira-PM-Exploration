@@ -1,5 +1,5 @@
 {
-  "current_cycle": 3,
+  "current_cycle": 4,
   "confluence_page_id": "425986",
   "confluence_page_url": "https://larboz13.atlassian.net/wiki/pages/viewpage.action?pageId=425986",
   "history": [
@@ -44,6 +44,23 @@
         "BE": 75,
         "API": 76,
         "FE": 77
+      }
+    },
+    {
+      "cycle": 4,
+      "features": [
+        "Subscription Boxes",
+        "Multi-Currency Support",
+        "One-Click Reorder",
+        "Guest Checkout"
+      ],
+      "issues_created": 96,
+      "sprint_ids": {
+        "UXD": 78,
+        "INF": 79,
+        "BE": 80,
+        "API": 81,
+        "FE": 82
       }
     }
   ]
